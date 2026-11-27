@@ -1,0 +1,23 @@
+{
+  "todos": [
+    {
+      "userId": 1,
+      "title": "read",
+      "completed": false,
+      "id": "xLUTID6y6zY"
+    },
+    {
+      "userId": 1,
+      "title": "write",
+      "completed": false,
+      "id": "Wrs9EcZqkyM"
+    },
+    {
+      "userId": 1,
+      "title": "explain",
+      "completed": false,
+      "id": "CGg-aR-aaRs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
